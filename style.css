@@ -1,0 +1,396 @@
+/* Police générale et fond */
+body { /* Style global du corps de page */
+  font-family: Manrope; /* Police principale */
+  background: #fef7ff; /* Couleur de fond */
+  margin: 0; /* Suppression des marges par défaut */
+}
+
+/* ----- HEADER ----- */
+header { /* En-tête */
+  display: flex; /* Flexbox pour alignement horizontal */
+  align-items: center; /* Centrer verticalement */
+  justify-content: space-between; /* Espacement entre éléments */
+  background: #fef7ff; /* Couleur de fond */
+  padding: 15px 5%; /* Padding interne */
+}
+
+/* Contenu */
+.header-content { /* Conteneur interne du header */
+  display: flex; /* Flexbox */
+  align-items: center; /* Centrer verticalement */
+  justify-content: space-between; /* Espacement horizontal */
+  max-width: 1200px; /* Largeur maximale */
+  margin: 0 auto; /* Centrer horizontalement */
+  padding: 15px 20px; /* Padding interne */
+  color: #65558f; /* Couleur du texte */
+  flex-wrap: wrap; /* Permet au contenu de se replier */
+}
+
+.logo img { /* Logo */
+  height: 50px; /* Hauteur de l'image */
+}
+
+/* Barre de recherche */
+.search-bar { /* Conteneur barre de recherche */
+  position: relative; /* Position relative pour positionner l’icône micro */
+}
+
+.search-bar input { /* Champ texte recherche */
+  padding: 10px 40px; /* Padding interne */
+  border-radius: 25px; /* Bords arrondis */
+  border: 1px solid #ccc; /* Bordure grise */
+  width: 300px; /* Largeur fixe */
+}
+
+.search-icon { /* Icône loupe */
+  position: absolute; /* Position absolue */
+  left: 15px; /* Décalage à gauche */
+  top: 50%; /* Centré verticalement */
+  transform: translateY(-50%); /* Ajuste parfaitement vertical */
+}
+
+.loupe { /* Image loupe */
+  width: 18px; /* Largeur de l'icône */
+  opacity: 0.6; /* Opacité */
+}
+
+/* ----- MICRO ----- */
+.voice-btn { /* Bouton micro */
+  position: absolute; /* Position absolue */
+  right: 10px; /* Décalage à droite */
+  top: 50%; /* Centré verticalement */
+  transform: translateY(-50%); /* Ajuste verticalement */
+  background: transparent; /* Fond transparent */
+  border: none; /* Pas de bordure */
+  font-size: 20px; /* Taille du texte/emoji */
+  cursor: pointer; /* Curseur main */
+  opacity: 0.6; /* Opacité */
+  transition: 0.3s; /* Transition pour hover */
+}
+
+.voice-btn.listening { /* Quand micro actif */
+  color: #ff7da8; /* Couleur rose */
+  opacity: 1; /* Pleine visibilité */
+}
+
+/* ----- MENU DE NAVIGATION ----- */
+.main-nav { /* Menu principal */
+  display: flex; /* Flexbox horizontal */
+  align-items: center; /* Centrer verticalement */
+  gap: 25px; /* Espacement entre liens */
+}
+
+/* Liens du menu */
+.nav-link { /* Lien navigation */
+  color: #65558f; /* Couleur texte */
+  text-decoration: none; /* Pas de soulignement */
+  font-weight: 600; /* Gras moyen */
+  transition: 0.3s; /* Transition douce */
+  cursor: pointer; /* Curseur main */
+}
+
+/* Couleur de survol */
+.nav-link:hover {
+  color: #ff9ea0; /* Devient rose au survol */
+}
+
+/* Lien actif souligné */
+.nav-link.active {
+  color: #ff9ea0; /* Texte rose */
+  border-bottom: 2px solid #ff9ea0; /* Souligné */
+}
+
+.fav-menu { /* Icône favoris */
+  font-size: 28px; /* Taille plus grande */
+}
+
+/* ----- BOUTON S'INSCRIRE ----- */
+.nav-cta { /* Bouton S'inscrire */
+  background: #65558f; /* Fond violet */
+  color: #fff; /* Texte blanc */
+  border: none; /* Pas de bordure */
+  padding: 8px 18px; /* Padding interne */
+  border-radius: 25px; /* Bords arrondis */
+  font-weight: 700; /* Texte en gras */
+  cursor: pointer; /* Curseur main */
+  transition: 0.3s; /* Transition douce */
+}
+
+/* Devient rose au survol */
+.nav-cta:hover {
+  background: #ff9ea0; /* Fond rose */
+}
+
+/* ----- BANDEAU CATÉGORIE ----- */
+.category-banner {
+  text-align: center; /* Centré */
+  background: #efeff0; /* Fond gris clair */
+  padding: 10px; /* Padding interne */
+  font-weight: 700; /* Texte gras */
+}
+
+.cat-link { /* Lien bandeau */
+  font-weight: 700; /* Gras */
+  color: #3b2f63; /* Couleur violet foncé */
+  text-decoration: none; /* Pas de soulignement */
+  cursor: pointer; /* Curseur main */
+  transition: 0.3s; /* Transition douce */
+}
+
+.cat-link:hover { /* Survol lien bandeau */
+  color: #ff9ea0; /* Devient rose */
+}
+
+.cat-link.active { /* Lien actif bandeau */
+  color: #ff9ea0; /* Couleur rose */
+}
+
+/* ----- SECTION ALBUM ----- */
+.album-section {
+  width: 90%; /* Largeur */
+  margin: 40px auto; /* Centré avec marge verticale */
+}
+
+.album-card { /* Carte album */
+  display: flex; /* Flexbox horizontal */
+  background: #fff; /* Fond blanc */
+  padding: 20px; /* Padding interne */
+  border-radius: 12px; /* Bords arrondis */
+  gap: 25px; /* Espace entre image et infos */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ombre */
+}
+
+.album-thumb img { /* Image album */
+  width: 400px; /* Largeur */
+  height: 420px; /* Hauteur */
+  border-radius: 12px; /* Bords arrondis */
+}
+
+.artist { /* Nom artiste */
+  color: #ff4f4f; /* Rouge */
+  font-weight: 700; /* Gras */
+}
+
+.rating span { /* Nombre d'avis */
+  color: #ff4f4f; /* Rouge */
+}
+
+.price-box { /* Encadré prix */
+  border: 2px solid #000; /* Bordure noire */
+  padding: 10px 15px; /* Padding */
+  border-radius: 10px; /* Bords arrondis */
+  width: 200px; /* Largeur */
+  margin-top: 10px; /* Marge haute */
+}
+
+.album-actions { /* Actions album */
+  margin-top: 20px; /* Marge haute */
+  display: flex; /* Flexbox */
+  gap: 15px; /* Espacement entre boutons */
+}
+
+/* ----- BOUTONS FAVORIS + ALERTE ----- */
+.btn,
+.btn-outline { /* Style commun boutons */
+  transition: 0.25s; /* Transition douce */
+  cursor: pointer; /* Curseur main */
+  border-radius: 25px; /* Bords arrondis */
+  padding: 10px 18px; /* Padding interne */
+  font-weight: 700; /* Texte gras */
+}
+
+.btn { /* Bouton plein */
+  background: #65558f; /* Fond violet */
+  color: #fff; /* Texte blanc */
+  border: none; /* Pas de bordure */
+}
+
+.btn-outline { /* Bouton outline */
+  background: transparent; /* Transparent */
+  border: 2px solid #65558f; /* Bordure violette */
+  color: #65558f; /* Texte violet */
+}
+
+.btn.active { /* Bouton plein actif */
+  background: #ff9ea0; /* Fond rose */
+}
+
+.btn-outline.active { /* Bouton outline actif */
+  border-color: #ff9ea0; /* Bordure rose */
+  color: #ff9ea0; /* Texte rose */
+}
+
+/* ----- TABLEAU MARCHANDS ----- */
+.merchant-table { /* Tableau marchands */
+  width: 100%; /* Largeur */
+  background: #fff; /* Fond blanc */
+  border: 1px solid #ddd; /* Bordure */
+  border-radius: 8px; /* Bords arrondis */
+  margin-top: 40px; /* Marge haute */
+  overflow: hidden; /* Contenu dépasse pas */
+}
+
+.merchant-table .row { /* Ligne tableau */
+  display: grid; /* Grille */
+  grid-template-columns: repeat(6, 1fr); /* 6 colonnes égales */
+  border-bottom: 1px solid #ddd; /* Séparateur */
+  padding: 10px; /* Padding */
+  text-align: center; /* Texte centré */
+  align-items: center; /* Contenu centré vertical */
+}
+
+.merchant-table .row div,
+.merchant-table .row a > div { /* Contenu cellules */
+  display: flex; /* Flexbox */
+  justify-content: center; /* Centré horizontal */
+  align-items: center; /* Centré vertical */
+}
+
+.merchant-table img { /* Logo marchands */
+  width: 80px; /* Largeur */
+  height: 50px; /* Hauteur */
+  object-fit: contain; /* Pas de déformation */
+  display: block; /* Bloc */
+}
+
+.merchant-table .header { /* Header tableau */
+  background: #65558f; /* Fond violet */
+  color: #fff; /* Texte blanc */
+  font-weight: 700; /* Gras */
+}
+
+.merchant-table strong { /* Texte fort */
+  font-weight: 800; /* Très gras */
+}
+
+/* ----- CARROUSEL ----- */
+.carousel-container { /* Conteneur carrousel */
+  position: relative; /* Position relative */
+  margin-top: 40px; /* Marge */
+}
+
+.carousel { /* Liste images */
+  display: flex; /* Flex horizontal */
+  gap: 15px; /* Espace entre images */
+  overflow-x: auto; /* Défilement horizontal */
+  scroll-behavior: smooth; /* Défilement doux */
+}
+
+.carousel::-webkit-scrollbar { /* Masquer scrollbar */
+  display: none;
+}
+
+.carousel img { /* Images carrousel */
+  width: 250px; /* Largeur */
+  height: 250px; /* Hauteur */
+  border-radius: 12px; /* Bords arrondis */
+}
+
+.arrow { /* Flèches carrousel */
+  position: absolute; /* Position absolue */
+  top: 50%; /* Centré vertical */
+  transform: translateY(-50%); /* Ajuste vertical */
+  width: 40px; /* Largeur */
+  height: 40px; /* Hauteur */
+  border-radius: 50%; /* Cercle */
+  border: none; /* Pas de bordure */
+  background: #65558f; /* Fond violet */
+  color: white; /* Texte blanc */
+  cursor: pointer; /* Curseur main */
+  transition: 0.2s; /* Transition douce */
+}
+
+.arrow:active { /* Flèche active */
+  background: #ff9ea0; /* Fond rose */
+}
+
+.arrow.left { /* Flèche gauche */
+  left: 5px; /* Position gauche */
+}
+
+.arrow.right { /* Flèche droite */
+  right: 5px; /* Position droite */
+}
+
+/* ----- FOOTER ----- */
+.site-footer { /* Pied de page */
+  background: linear-gradient(#65558f, #4d3f78); /* Dégradé violet */
+  padding: 50px 8%; /* Padding */
+  color: white; /* Texte blanc */
+}
+
+.footer-container { /* Conteneur footer */
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Espacement */
+  flex-wrap: wrap; /* Repli sur petits écrans */
+}
+
+.footer-links { /* Liens footer */
+  display: flex; /* Flex horizontal */
+  gap: 60px; /* Espacement */
+}
+
+.footer-links .col { /* Colonnes liens */
+  display: flex; /* Flex vertical */
+  flex-direction: column; /* Colonne */
+  gap: 6px; /* Espacement vertical */
+}
+
+.footer-links h4 { /* Titres colonnes */
+  color: #ff9ea0; /* Rose */
+  font-weight: 800; /* Très gras */
+  font-size: 20px; /* Taille */
+}
+
+.footer-links a { /* Liens texte */
+  color: white; /* Blanc par défaut */
+  text-decoration: none; /* Pas de soulignement */
+  transition: 0.3s; /* Transition douce */
+}
+
+.footer-links a:hover { /* Survol liens */
+  color: #ff9ea0; /* Devient rose */
+}
+
+.footer-logo { /* Logo footer */
+  width: 150px; /* Largeur */
+}
+
+.footer-socials h4 { /* Titre réseaux sociaux */
+  color: #ff9ea0; /* Rose */
+  font-size: 20px; /* Taille */
+}
+
+.footer-socials img { /* Icônes réseaux */
+  width: 30px; /* Largeur */
+  margin-right: 10px; /* Espace entre icônes */
+  filter: brightness(0) invert(1); /* Rendre icône blanche */
+}
+
+.footer-bottom { /* Texte bas footer */
+  text-align: center; /* Centré */
+  font-size: 13px; /* Taille */
+  padding-top: 30px; /* Marge haute */
+  color: #ddd; /* Gris clair */
+}
+
+/* ----- POPUP (post-it) ----- */
+.popup { /* Popup post-it */
+  position: fixed; /* Fixé à l’écran */
+  bottom: 20px; /* Décalage bas */
+  right: -300px; /* Hors écran à droite */
+  background: #ff9ea0; /* Fond rose */
+  color: #fff; /* Texte blanc */
+  padding: 12px 20px; /* Padding */
+  border-radius: 10px; /* Bords arrondis */
+  font-weight: 700; /* Gras */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Ombre */
+  transition: 0.5s ease; /* Transition */
+  opacity: 0; /* Invisible par défaut */
+  z-index: 9999; /* Au-dessus des autres éléments */
+}
+
+.popup.show { /* Popup visible */
+  right: 20px; /* Position visible */
+  opacity: 1; /* Pleine visibilité */
+}

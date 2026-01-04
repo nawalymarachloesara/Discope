@@ -1,0 +1,172 @@
+<!DOCTYPE HTML> <!-- Déclare le type de document HTML5 -->
+<html lang="fr"> <!-- Début du document HTML, langue française -->
+<head> <!-- Début de l'en-tête -->
+<meta charset="utf-8" /> <!-- Encodage des caractères -->
+<meta name="viewport" content="width=device-width,initial-scale=1" /> <!-- Adaptation aux écrans mobiles -->
+<title>Contact</title> <!-- Titre de la page -->
+<link rel="stylesheet" href="contact.css"/> <!-- Lien vers la feuille de style CSS -->
+	<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"> <!-- Import de la police Google Fonts -->
+</head> <!-- Fin de l'en-tête -->
+
+<body> <!-- Début du corps de la page -->
+
+  <header> <!-- En-tête du site -->
+    <div class="logo"> <!-- Conteneur du logo -->
+      <img src="image/logo.png" alt="Logo"> <!-- Image du logo -->
+    </div>
+
+    <!-- ---- BARRE DE RECHERCHE AVEC MICRO ---- -->
+    <div class="search-bar"> <!-- Conteneur de la barre de recherche -->
+      <span class="search-icon"><img src="image/loupe.svg" class="loupe"></span> <!-- Icône loupe -->
+      <input type="text" id="search-input" placeholder="Rechercher un album..."> <!-- Champ de recherche -->
+      <button id="voice-btn" class="voice-btn">🔉</button> <!-- Bouton de recherche vocale -->
+    </div>
+
+    <nav class="main-nav"> <!-- Menu de navigation -->
+        <a class="nav-link" href="accueil.html">Accueil</a> <!-- Lien accueil -->
+        <a class="nav-link" href="">CD</a> <!-- Lien CD -->
+        <a class="nav-link" href="">Vinyle</a> <!-- Lien actif -->
+        <a class="nav-link  active" href="contact.html">Contact</a> <!-- Lien contact -->
+        <a class="nav-link"href="équipe.html">À propos</a> <!-- Lien à propos -->
+        <a class="nav-link fav-menu">♥</a> <!-- Accès favoris -->
+        <button class="nav-cta" onclick="window.location.href='inscription.html'">S'inscrire</button>
+    </nav>
+
+      <!-- ----- POPUP (post-it) ----- -->
+      <div id="popup" class="popup">Action effectuée !</div> <!-- Message popup -->
+
+  </header> <!-- Fin du header -->
+
+  <section id="contact"> <!-- Section contact -->
+
+    <h2> Contact </h2> <!-- Titre de la section -->
+
+  <div class="contact-wrapper"> <!-- Conteneur principal -->
+
+  <!-- Left contact page -->
+
+    <form id="contact-form" class="form-horizontal" role="form"> <!-- Formulaire de contact -->
+
+      <div class="form-group"> <!-- Groupe de champ -->
+        <div class="col-sm-12"> <!-- Colonne pleine largeur -->
+          <input type="text" class="form-control" id="name" placeholder="  NAME" name="name" value="" required> <!-- Champ nom -->
+        </div>
+      </div>
+
+      <div class="form-group"> <!-- Groupe de champ -->
+        <div class="col-sm-12"> <!-- Colonne pleine largeur -->
+          <input type="email" class="form-control" id="email" placeholder="  EMAIL" name="email" value="" required> <!-- Champ email -->
+        </div>
+      </div>
+
+      <textarea class="form-control" rows="10" placeholder="  MESSAGE" name="message" required></textarea> <!-- Zone de message -->
+
+      <button class="btn btn-primary send-button" id="submit" type="submit" value="SEND"> <!-- Bouton envoyer -->
+        <div class="alt-send-button"> <!-- Conteneur du bouton -->
+          <i class="fa fa-paper-plane"></i><span class="send-text"> Envoyer</span> <!-- Icône et texte -->
+        </div>
+
+      </button>
+
+    </form> <!-- Fin du formulaire -->
+
+  <!-- Left contact page -->
+
+      <div class="direct-contact-container"> <!-- Conteneur des infos de contact -->
+
+        <ul class="contact-list"> <!-- Liste des contacts -->
+          <li class="list-item"><i class="fa fa-map-marker fa-2x"><span class="contact-text place"> Siège social : Paris</span></i></li> <!-- Adresse -->
+
+          <li class="list-item"><i class="fa fa-phone fa-2x"><span class="contact-text phone"><a href="tel:1-212-555-5555" title="Give me a call">03 87 09 98 06</a></span></i></li> <!-- Téléphone -->
+
+          <li class="list-item"><i class="fa fa-envelope fa-2x"><span class="contact-text gmail"><a href="mailto:#" title="Send me an email">discope@gmail.fr</a></span></i></li> <!-- Email -->
+
+        </ul>
+
+<hr> <!-- Ligne de séparation -->
+
+<ul class="social-media-list"> <!-- Liste des réseaux sociaux -->
+  <li>
+    <a href="https://www.instagram.com" target="_blank"> <!-- Lien Instagram -->
+      <img src="image/instagram.png.webp" alt="instagram" /> <!-- Icône Instagram -->
+    </a>
+  </li>
+  <li>
+    <a href="https://www.youtube.com/watch?v=H5EYMyhqK48" target="_blank"> <!-- Lien YouTube -->
+      <img src="image/youtube.png.webp" alt="youtube" /> <!-- Icône YouTube -->
+    </a>
+  </li>
+  <li>
+    <a href="https://www.facebook.com" target="_blank"> <!-- Lien Facebook -->
+      <img src="image/facebook.png.webp" alt="facebook" /> <!-- Icône Facebook -->
+    </a>
+  </li>
+  <li>
+    <a href="https://www.tiktok.com/" target="_blank"> <!-- Lien TikTok -->
+      <img src="image/tiktok.png.webp" alt="tiktok" /> <!-- Icône TikTok -->
+    </a>
+  </li>
+</ul>
+<hr> <!-- Ligne de séparation -->
+
+        <div class="copyright">&copy; ALL OF THE RIGHTS RESERVED </div> <!-- Mention légale -->
+
+      </div>
+
+  </div>
+  </section>
+
+  <!-- ----- PIED DE PAGE ----- -->
+  <footer class="site-footer"> <!-- Footer -->
+    <div class="footer-container"> <!-- Conteneur du footer -->
+
+      <!-- Logo et description -->
+      <div class="footer-left"> <!-- Partie gauche -->
+        <img src="image/logo.png" class="footer-logo" alt="Logo bas de page"> <!-- Logo -->
+        <p>Disposer de toutes les informations à portée de main est essentiel <br>
+          pour prendre la meilleure décision. <br> </p> <!-- Texte descriptif -->
+
+          <p> Nous sommes l’un des meilleurs services de comparaison de prix<br>
+          et d'album au monde, ayant pour seul objectif d’aider les consommateurs <br>à prendre des décisions d’achat plus éclairées.</p> <!-- Texte descriptif -->
+      </div>
+
+      <div class="footer-links"> <!-- Liens -->
+          <div class="col">
+              <h4>Explorer</h4>
+              <a href="accueil.html">Accueil</a>
+              <a href="">CD</a>
+              <a href="">Vinyles</a>
+          </div>
+
+          <div class="col">
+              <h4>Informations</h4>
+              <a href="">Favoris</a>
+              <a href="équipe.html">À propos</a>
+              <a href="contact.html">Contact</a>
+          </div>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-socials"> <!-- Réseaux sociaux -->
+        <h4>Suivez-nous</h4>
+        <a href="https://www.facebook.com/?locale=fr_FR">
+        <img src="image/facebook.png.webp" alt="Facebook" ></a>
+        <a href="https://www.instagram.com/">
+        <img src="image/instagram.png.webp" alt="Instagram"></a>
+        <a href="https://www.youtube.com/?gl=FR&hl=fr">
+        <img src="image/youtube.png.webp" alt="YouTube"></a>
+        <a href="https://www.tiktok.com/fr/">
+        <img src="image/tiktok.png.webp" alt="TikTok"></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom"> <em> © 2025 Discope </em></div> <!-- Bas de footer -->
+  </footer>
+
+<script src="script4.js"></script> <!-- Lien vers le fichier JavaScript -->
+
+  </body> <!-- Fin du body -->
+</html> <!-- Fin du document HTML -->

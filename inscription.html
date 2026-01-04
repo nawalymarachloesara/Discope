@@ -1,0 +1,176 @@
+<!DOCTYPE HTML> <!-- Déclare le type de document HTML5 -->
+<html lang="fr"> <!-- Début du document HTML en français -->
+<head> <!-- En-tête du document -->
+<meta charset="utf-8" /> <!-- Encodage UTF-8 -->
+<meta name="viewport" content="width=device-width,initial-scale=1" /> <!-- Responsive mobile -->
+<title>Inscription</title> <!-- Titre de la page -->
+<link rel="stylesheet" href="inscri.css" /> <!-- Lien vers la feuille de style -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"> <!-- Police Google Fonts -->
+	<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+</head> <!-- Fin du head -->
+
+<!-- ----- HEADER ----- -->
+<header> <!-- En-tête du site -->
+    <div class="logo"> <!-- Conteneur du logo -->
+      <img src="image/logo.png" alt="Logo"> <!-- Image du logo -->
+    </div>
+
+    <!-- ---- BARRE DE RECHERCHE AVEC MICRO ---- -->
+    <div class="search-bar"> <!-- Conteneur de la barre de recherche -->
+      <span class="search-icon"><img src="image/loupe.svg" class="loupe"></span> <!-- Icône loupe -->
+      <input type="text" id="search-input" placeholder="Rechercher un album..."> <!-- Champ de recherche -->
+      <button id="voice-btn" class="voice-btn">🔉</button> <!-- Bouton micro -->
+    </div>
+
+
+        <nav class="main-nav"> <!-- Menu de navigation -->
+            <a class="nav-link" href="accueil.html">Accueil</a> <!-- Lien accueil -->
+            <a class="nav-link" href="">CD</a> <!-- Lien CD -->
+            <a class="nav-link" href="">Vinyle</a> <!-- Lien actif -->
+            <a class="nav-link" href="contact.html">Contact</a> <!-- Lien contact -->
+            <a class="nav-link"href="équipe.html">À propos</a> <!-- Lien à propos -->
+            <a class="nav-link fav-menu">♥</a> <!-- Accès favoris -->
+            <button class="nav-cta" onclick="window.location.href='inscription.html'">S'inscrire</button>
+        </nav>
+
+      <!-- ----- POPUP (post-it) ----- -->
+      <div id="popup" class="popup">Action effectuée !</div> <!-- Message popup -->
+
+  </header> <!-- Fin du header -->
+
+  <body> <!-- Début du corps -->
+
+<!-- ----- forms s'inscrire ----- -->
+
+<form class="box" action="" method="post"> <!-- Formulaire d'inscription -->
+    <h1 class="box-title">S'inscrire</h1> <!-- Titre du formulaire -->
+  <input type="text" class="box-input" name="username" placeholder="Nom d'utilisateur" required /> <!-- Champ nom utilisateur -->
+    <input type="text" class="box-input" name="email" placeholder="Email" required /> <!-- Champ email -->
+    <input type="password" class="box-input" name="password" placeholder="Mot de passe" required /> <!-- Champ mot de passe -->
+  <input list="browsers" style="display: none;" class="box-input"> <!-- Champ caché lié au datalist -->
+
+<datalist id="browsers"> <!-- Liste de suggestions -->
+  <option value="Internet Explorer"> <!-- Option -->
+  <option value="Firefox"> <!-- Option -->
+  <option value="Google Chrome"> <!-- Option -->
+  <option value="Opera"> <!-- Option -->
+  <option value="Safari"> <!-- Option -->
+    </option> <!-- Fermeture incorrecte mais conservée -->
+</datalist> <!-- Fin du datalist -->
+
+      <button class="btn btn-primary send-button" id="submit" type="submit" value="SEND"> <!-- Bouton inscription -->
+        <div class="alt-send-button"> <!-- Conteneur interne -->
+          <i class="fa fa-paper-plane"></i><span class="send-text"> S'inscrire</span> <!-- Icône et texte -->
+        </div>
+        </button>
+
+  <div class="titre de connexion" class="box"> <!-- Bloc connexion -->
+    <h1 class="box-inscrire">Se Connecter</h1> <!-- Titre -->
+    <h4 classe="phrase">Vous avez déjà un compte ? </h4> <!-- Texte explicatif -->
+  </div>
+
+        <button class="btn btn-primary send-button" id="submit" type="submit" value="SEND"
+        style="width:100%; text-align:center;"> <!-- Bouton Apple -->
+  <div class="alt-send-button"
+       style="display:flex; justify-content:center; align-items:center; gap:8px; width:100%;"> <!-- Alignement -->
+
+    <i class="fa fa-paper-plane"></i> <!-- Icône -->
+
+    <span class="send-text" style="display:flex; align-items:center; gap:8px;"> <!-- Texte bouton -->
+      Connecter avec Apple
+      <a href="https://www.facebook.com/?locale=fr_FR"> <!-- Lien -->
+        <img src="image/apple.png" alt="Apple"
+             style="width:20px; height:20px; vertical-align:middle;"> <!-- Icône Apple -->
+      </a>
+    </span>
+  </div>
+</button>
+
+      <button class="btn btn-primary send-button" id="submit" type="submit" value="SEND"
+        style="width:100%; text-align:center;"> <!-- Bouton Google -->
+  <div class="alt-send-button"
+       style="display:flex; justify-content:center; align-items:center; gap:8px; width:100%;"> <!-- Alignement -->
+
+    <i class="fa fa-paper-plane"></i> <!-- Icône -->
+
+    <span class="send-text" style="display:flex; align-items:center; gap:8px;"> <!-- Texte bouton -->
+      Connecter avec Google
+      <a href="https://www.facebook.com/?locale=fr_FR"> <!-- Lien -->
+        <img src="image/google.png" alt="Google"
+             style="width:20px; height:20px; vertical-align:middle;"> <!-- Icône Google -->
+      </a>
+    </span>
+  </div>
+</button>
+
+       <button class="btn btn-primary send-button" id="submit" type="submit" value="SEND"
+        style="width:100%; text-align:center;"> <!-- Bouton Facebook -->
+  <div class="alt-send-button"
+       style="display:flex; justify-content:center; align-items:center; gap:8px; width:100%;"> <!-- Alignement -->
+
+    <i class="fa fa-paper-plane"></i> <!-- Icône -->
+
+    <span class="send-text" style="display:flex; align-items:center; gap:8px;"> <!-- Texte bouton -->
+      Connecter avec Facebook
+        <img src="image/facebook.png.webp" alt="Facebook"
+             style="width:20px; height:20px; vertical-align:middle;"> <!-- Icône Facebook -->
+      </a>
+    </span>
+
+  </div>
+</button>
+
+</form> <!-- Fin du formulaire -->
+
+<!-- ----- PIED DE PAGE ----- -->
+  <footer class="site-footer"> <!-- Footer -->
+    <div class="footer-container"> <!-- Conteneur footer -->
+
+      <!-- Logo et description -->
+      <div class="footer-left"> <!-- Partie gauche -->
+        <img src="image/logo.png" class="footer-logo" alt="Logo bas de page"> <!-- Logo -->
+        <p>Disposer de toutes les informations à portée de main est essentiel <br>
+          pour prendre la meilleure décision. <br> </p> <!-- Texte -->
+
+          <p> Nous sommes l’un des meilleurs services de comparaison de prix<br>
+          et d'album au monde, ayant pour seul objectif d’aider les consommateurs <br>à prendre des décisions d’achat plus éclairées.</p> <!-- Texte -->
+      </div>
+
+      <div class="footer-links"> <!-- Liens -->
+          <div class="col">
+              <h4>Explorer</h4>
+              <a href="accueil.html">Accueil</a>
+              <a href="">CD</a>
+              <a href="">Vinyles</a>
+          </div>
+
+          <div class="col">
+              <h4>Informations</h4>
+              <a href="">Favoris</a>
+              <a href="équipe.html">À propos</a>
+              <a href="contact.html">Contact</a>
+          </div>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-socials"> <!-- Réseaux sociaux -->
+        <h4>Suivez-nous</h4>
+        <a href="https://www.facebook.com/?locale=fr_FR">
+        <img src="image/facebook.png.webp" alt="Facebook" ></a>
+        <a href="https://www.instagram.com/">
+        <img src="image/instagram.png.webp" alt="Instagram"></a>
+        <a href="https://www.youtube.com/?gl=FR&hl=fr">
+        <img src="image/youtube.png.webp" alt="YouTube"></a>
+        <a href="https://www.tiktok.com/fr/">
+        <img src="image/tiktok.png.webp" alt="TikTok"></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom"> <em> © 2025 Discope </em></div> <!-- Bas de page -->
+  </footer>
+
+  <script src="script3.js"></script> <!-- Script JavaScript -->
+
+</body> <!-- Fin du body -->
+</html> <!-- Fin du document -->

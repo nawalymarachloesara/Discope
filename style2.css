@@ -1,0 +1,291 @@
+/* ----------- GLOBAL ----------- */ /* section globale */
+body { /* corps du site */
+  margin: 0; /* marge extérieure */
+  font-family: Manrope; /* police */
+  background-color: #f8f9fa; /* fond */
+  color: #333; /* couleur texte */
+} /* fin body */
+
+/* ----- HEADER ----- */ /* section header */
+header { /* balise header */
+  display: flex; /* flexbox */
+  align-items: center; /* alignement vertical */
+  justify-content: space-between; /* espacement */
+  background: #fef7ff; /* fond */
+  padding: 15px 5%; /* padding */
+} /* fin header */
+
+/* Contenu */ /* contenu header */
+.header-content { /* conteneur */
+  display: flex; /* flex */
+  align-items: center; /* centrage */
+  justify-content: space-between; /* espacement */
+  max-width: 1200px; /* largeur max */
+  margin: 0 auto; /* centrage */
+  padding: 15px 20px; /* padding */
+  color: #65558f; /* couleur */
+  flex-wrap: wrap; /* retour ligne */
+} /* fin header-content */
+
+.logo img { /* image logo */
+  height: 50px; /* hauteur */
+} /* fin logo */
+
+/* Barre de recherche */ /* search */
+.search-bar { /* conteneur */
+  position: relative; /* position */
+} /* fin search-bar */
+
+.search-bar input { /* input */
+  padding: 10px 40px; /* padding */
+  border-radius: 25px; /* arrondi */
+  border: 1px solid #ccc; /* bordure */
+  width: 300px; /* largeur */
+} /* fin input */
+
+.search-icon { /* icône */
+  position: absolute; /* absolu */
+  left: 15px; /* gauche */
+  top: 50%; /* vertical */
+  transform: translateY(-50%); /* centrage */
+} /* fin icon */
+
+.loupe { /* image loupe */
+  width: 18px; /* taille */
+  opacity: 0.6; /* opacité */
+} /* fin loupe */
+
+/* ----- MICRO ----- */ /* micro */
+.voice-btn { /* bouton */
+  position: absolute; /* absolu */
+  right: 10px; /* droite */
+  top: 50%; /* vertical */
+  transform: translateY(-50%); /* centrage */
+  background: transparent; /* fond */
+  border: none; /* bord */
+  font-size: 20px; /* taille */
+  cursor: pointer; /* curseur */
+  opacity: 0.6; /* opacité */
+  transition: 0.3s; /* animation */
+} /* fin voice */
+
+.voice-btn.listening { /* écoute */
+  color: #ff7da8; /* couleur */
+  opacity: 1; /* visible */
+} /* fin listening */
+
+/* ----- MENU DE NAVIGATION ----- */ /* menu */
+.main-nav { /* nav */
+  display: flex; /* flex */
+  align-items: center; /* centre */
+  gap: 25px; /* espace */
+} /* fin nav */
+
+/* Liens du menu */ /* liens */
+.nav-link { /* lien */
+  color: #65558f; /* couleur */
+  text-decoration: none; /* pas souligné */
+  font-weight: 600; /* gras */
+  transition: 0.3s; /* transition */
+  cursor: pointer; /* main */
+} /* fin lien */
+
+/* Couleur de survol */ /* hover */
+.nav-link:hover { /* survol */
+  color: #ff9ea0; /* rose */
+} /* fin hover */
+
+/* Lien actif souligné */ /* actif */
+.nav-link.active { /* actif */
+  color: #ff9ea0; /* couleur */
+  border-bottom: 2px solid #ff9ea0; /* soulignement */
+} /* fin actif */
+
+.fav-menu { /* favoris */
+  font-size: 28px; /* taille */
+} /* fin fav */
+
+/* ----- BOUTON S'INSCRIRE ----- */ /* bouton */
+.nav-cta { /* CTA */
+  background: #65558f; /* fond */
+  color: #fff; /* texte */
+  border: none; /* bord */
+  padding: 8px 18px; /* padding */
+  border-radius: 25px; /* arrondi */
+  font-weight: 700; /* gras */
+  cursor: pointer; /* curseur */
+  transition: 0.3s; /* animation */
+} /* fin CTA */
+
+/* devient rose au survol */ /* hover */
+.nav-cta:hover { /* survol */
+  background: #ff9ea0; /* rose */
+} /* fin hover */
+
+/* ----------- CONTAINER ----------- */ /* container */
+.equipe { /* équipe */
+  background-color: #1e1e1e; /* fond */
+  padding: 80px 20px; /* padding */
+  text-align: center; /* centre */
+} /* fin equipe */
+
+.equipe h2 { /* titre */
+  font-size: 2rem; /* taille */
+  font-weight: 700; /* gras */
+  color: white; /* couleur */
+  margin-bottom: 50px; /* marge */
+} /* fin h2 */
+
+/* ----------- LAYOUT ----------- */ /* layout */
+.row { /* ligne */
+  display: flex; /* flex */
+  flex-wrap: wrap; /* wrap */
+  justify-content: center; /* centre */
+  gap: 30px; /* espace */
+} /* fin row */
+
+.card { /* carte */
+  background-color: #ff9ea0; /* fond */
+  border-radius: 10px; /* arrondi */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* ombre */
+  width: 300px; /* largeur */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* transition */
+} /* fin card */
+
+.card:hover { /* hover */
+  transform: translateY(-5px); /* effet */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2); /* ombre */
+} /* fin hover */
+
+/* ----------- CARD CONTENT ----------- */ /* contenu */
+.card-body { /* body */
+  padding: 30px 20px; /* padding */
+} /* fin body */
+
+.card-body img { /* image */
+  width: 100px; /* largeur */
+  height: 100px; /* hauteur */
+  border-radius: 50%; /* rond */
+  object-fit: cover; /* ajustement */
+  margin-bottom: 15px; /* marge */
+} /* fin img */
+
+.card-body h5 { /* titre */
+  font-size: 1.25rem; /* taille */
+  font-weight: 600; /* gras */
+  margin-bottom: 5px; /* marge */
+} /* fin h5 */
+
+.card-body .subtitle { /* sous-titre */
+  font-size: 0.9rem; /* taille */
+  color: #1e1e1e; /* couleur */
+  margin-bottom: 15px; /* marge */
+} /* fin subtitle */
+
+.card-body .quote { /* citation */
+  font-size: 0.95rem; /* taille */
+  font-style: italic; /* italique */
+  color: #1e1e1e; /* couleur */
+  margin-bottom: 20px; /* marge */
+} /* fin quote */
+
+/* ----------- RESPONSIVE ----------- */ /* responsive */
+@media (max-width: 900px) { /* media */
+  .row { /* row */
+    flex-direction: column; /* colonne */
+    align-items: center; /* centre */
+  } /* fin row */
+
+  .card { /* card */
+    width: 90%; /* largeur */
+    max-width: 400px; /* max */
+  } /* fin card */
+} /* fin media */
+
+/* ----- FOOTER ----- */ /* footer */
+.site-footer { /* site footer */
+  background: linear-gradient(#65558f, #4d3f78); /* dégradé */
+  padding: 50px 8%; /* padding */
+  color: white; /* texte */
+} /* fin footer */
+
+/* Conteneur du footer */ /* container */
+.footer-container { /* conteneur */
+  display: flex; /* flex */
+  justify-content: space-between; /* espace */
+  flex-wrap: wrap; /* wrap */
+} /* fin container */
+
+/* Liens et colonnes */ /* liens */
+.footer-links { /* liens */
+  display: flex; /* flex */
+  gap: 60px; /* espace */
+} /* fin links */
+
+.footer-links .col { /* colonne */
+  display: flex; /* flex */
+  flex-direction: column; /* colonne */
+  gap: 6px; /* espace */
+} /* fin col */
+
+/* Titres du footer */ /* titres */
+.footer-links h4 { /* titre */
+  color: #ff9ea0; /* rose */
+  font-weight: 800; /* gras */
+  font-size: 20px; /* taille */
+} /* fin h4 */
+
+/* Effet au survol sur les liens */ /* hover */
+.footer-links a { /* lien */
+  color: white; /* base */
+  text-decoration: none; /* none */
+  transition: 0.3s; /* transition */
+} /* fin a */
+
+.footer-links a:hover { /* hover */
+  color: #ff9ea0; /* rose */
+} /* fin hover */
+
+.footer-logo { /* logo */
+  width: 150px; /* largeur */
+} /* fin logo */
+
+/* liens réseaux sociaux */ /* réseaux */
+.footer-socials h4{ /* titre */
+    color: #ff9ea0; /* couleur */
+    font-size: 20px; /* taille */
+} /* fin h4 */
+
+.footer-socials img { /* icône */
+  width: 30px; /* largeur */
+  margin-right: 10px; /* marge */
+  filter: brightness(0) invert(1); /* filtre */
+} /* fin img */
+
+.footer-bottom { /* bas */
+  text-align: center; /* centre */
+  font-size: 13px; /* taille */
+  padding-top: 30px; /* padding */
+  color: #ddd; /* couleur */
+} /* fin bottom */
+
+/* ----- POPUP (post-it) ----- */ /* popup */
+.popup { /* popup */
+  position: fixed; /* fixe */
+  bottom: 20px; /* bas */
+  right: -300px; /* caché */
+  background: #ff9ea0; /* fond */
+  color: #fff; /* texte */
+  padding: 12px 20px; /* padding */
+  border-radius: 10px; /* arrondi */
+  font-weight: 700; /* gras */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* ombre */
+  transition: 0.5s ease; /* transition */
+  opacity: 0; /* invisible */
+  z-index: 9999; /* priorité */
+} /* fin popup */
+
+.popup.show { /* visible */
+  right: 20px; /* affiché */
+  opacity: 1; /* visible */
+}) /* FIN — ligne conservée telle quelle */

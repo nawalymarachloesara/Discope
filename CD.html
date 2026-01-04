@@ -1,0 +1,268 @@
+<!DOCTYPE html> <!-- Déclaration du type de document HTML5 -->
+<html lang="fr"> <!-- Début du document, langue française -->
+<head> <!-- Début de l’en-tête -->
+  <meta charset="UTF-8"> <!-- Encodage UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive -->
+  <title>Nevermind - Nirvana | Vinyle</title> <!-- Titre de la page -->
+  <link rel="stylesheet" href="style.css"> <!-- Lien vers le CSS principal -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"> <!-- Police Google Fonts -->
+</head> <!-- Fin de l’en-tête -->
+
+<body> <!-- Début du corps de page -->
+
+  <!-- ----- HEADER ----- -->
+  <header> <!-- Section header -->
+    <div class="logo"> <!-- Logo -->
+      <img src="images/logo.png" alt="Logo"> <!-- Image du logo -->
+    </div> <!-- Fin logo -->
+
+    <!-- ---- BARRE DE RECHERCHE AVEC MICRO ---- -->
+    <div class="search-bar"> <!-- Barre de recherche -->
+      <span class="search-icon"><img src="images/loupe.svg" class="loupe"></span> <!-- Icône loupe -->
+      <input type="text" id="search-input" placeholder="Rechercher un album..."> <!-- Champ texte -->
+      <button id="voice-btn" class="voice-btn">🔉</button> <!-- Bouton micro -->
+    </div> <!-- Fin search-bar -->
+
+    <nav class="main-nav"> <!-- Menu de navigation -->
+        <a class="nav-link" href="accueil.html">Accueil</a> <!-- Lien accueil -->
+        <a class="nav-link active" href="">CD</a> <!-- Lien CD -->
+        <a class="nav-link" href="">Vinyle</a> <!-- Lien actif -->
+        <a class="nav-link" href="contact.html">Contact</a> <!-- Lien contact -->
+        <a class="nav-link" href="équipe.html">À propos</a> <!-- Lien à propos -->
+        <a class="nav-link fav-menu">♥</a> <!-- Accès favoris -->
+        <button class="nav-cta" onclick="window.location.href='inscription.html'">S'inscrire</button>
+    </nav>
+
+  </header> <!-- Fin header -->
+
+  <!-- ----- BANDEAU DE CATÉGORIE ----- -->
+  <section class="category-banner"> <!-- Bandeau catégorie -->
+    <a class="cat-link active">CD</a> | <!-- Lien CD -->
+    <a class="cat-link">Vinyle</a> <!-- Lien Vinyle actif -->
+  </section> <!-- Fin category-banner -->
+
+  <!-- ----- SECTION ALBUM ----- -->
+  <main class="album-section"> <!-- Section album principal -->
+
+    <!-- Carte de l’album -->
+    <div class="album-card"> <!-- Carte album -->
+
+      <!-- Image de l’album -->
+      <div class="album-thumb"> <!-- Image miniature -->
+        <img src="assets/nirvana.png" alt="Pochette Ariana Grande"> <!-- Image album -->
+      </div> <!-- Fin album-thumb -->
+
+      <!-- Infos sur l’album -->
+      <div class="album-info"> <!-- Infos album -->
+        <h2>Nervermind : Nirvana <span class="edition">(30th Anniversary Édition Deluxe)</span></h2> <!-- Titre + édition -->
+        <p class="artist">Nirvana</p> <!-- Nom artiste -->
+
+        <!-- Note de l’album -->
+        <div class="rating">★★★★★ <span>(3500 évaluations)</span></div> <!-- Étoiles + nombre avis -->
+
+        <!-- Détails de l’album -->
+        <p class="meta">Album, CD</p> <!-- Type produit -->
+        <p class="meta">DGC Records – 2021</p> <!-- Label et année -->
+        <p class="meta">Dimensions : 14,2 × 12,5 × 0,7 cm</p> <!-- Dimensions -->
+        <p class="ean">EAN : 0602438625314</p> <!-- Code EAN -->
+
+        <!-- Encadré du prix -->
+        <div class="price-box"> <!-- Prix -->
+          <div>Meilleur Prix</div> <!-- Label -->
+          <strong>7,09€</strong> <!-- Prix -->
+        </div> <!-- Fin price-box -->
+
+        <!-- ----- BOUTONS FAVORIS + ALERTE ----- -->
+        <div class="album-actions"> <!-- Actions album -->
+          <button class="btn fav-btn">Ajouter aux Favoris</button> <!-- Bouton favoris -->
+          <button class="btn-outline alert-btn">Créer une alerte</button> <!-- Bouton alerte -->
+        </div> <!-- Fin album-actions -->
+      </div> <!-- Fin album-info -->
+    </div> <!-- Fin album-card -->
+
+    <!-- ----- TABLEAU DES MARCHANDS ----- -->
+    <div class="merchant-table"> <!-- Tableau marchands -->
+
+      <div class="row header"> <!-- Header tableau -->
+        <div>Site marchand</div>
+        <div>État</div>
+        <div>Disponibilité</div>
+        <div>Notes</div>
+        <div>Lieu</div>
+        <div>Prix</div>
+      </div> <!-- Fin header -->
+
+      <!-- 1ère ligne -->
+      <div class="row"> <!-- Ligne 1 -->
+        <a href="https://fr.shopping.rakuten.com/mfp/7408597/nevermind-nirvana?pid=7350475696"> <!-- lien -->
+          <div><img src="images/rakuten.png" alt="boutique 1"></div> <!-- image -->
+        </a>
+        <div>Très bon</div>
+        <div>En stock</div>
+        <div>5/5</div>
+        <div>Metz</div>
+        <div><strong>7.09€</strong></div>
+      </div> <!-- Fin ligne 1 -->
+
+      <!-- 2ème ligne -->
+      <div class="row"> <!-- Ligne 2 -->
+        <a href="https://www.amazon.fr/dp/B09GWRC1QY?linkCode=ogi&psc=1&tag=chasseauxlivr-21&th=1"> <!-- lien -->
+          <div><img src="images/amazon.webp" alt="boutique 2"></div> <!-- image -->
+        </a>
+        <div>Très bon</div>
+        <div>En stock</div>
+        <div>4.8/5</div>
+        <div>Metz</div>
+        <div><strong>11.61€</strong></div>
+      </div> <!-- Fin ligne 2 -->
+
+      <!-- 3ème ligne -->
+      <div class="row"> <!-- Ligne 3 -->
+        <a href="https://www.amazon.fr/dp/B09GWRC1QY?tag=chasseauxlivr-21&linkCode=ogi&th=1&psc=1">
+          <div><img src="images/amazon.webp" alt="boutique 3"></div> <!-- Logo marchand -->
+        </a>
+        <div>Neuf</div>
+        <div>En stock</div>
+        <div>4.8/5</div>
+        <div>Metz</div>
+        <div><strong>12.78</strong></div>
+      </div> <!-- Fin ligne 3 -->
+
+      <!-- 4ème ligne -->
+      <div class="row"> <!-- Ligne 4 -->
+        <a href="https://www.fnac.com/a16307836/Nirvana-Nevermind-30th-Anniversary-Edition-Deluxe-CD-album?awc=12665_1765968060_035f2d35bf7eebc37fb27b3411670267&eaf-creative=generiqueaff&eaf-creativetype=1x1&eaf-name=generiqueaff&eaf-publisher=AWIN&eseg-item=285065&eseg-name=AWINID&oref=064c13fa-454d-8797-0e00-3e6d02a23149&Origin=Awin285065&sv_campaign_id=285065&sv1=affiliate">
+          <div><img src="images/fnac.png" alt="boutique 4"></div> <!-- Logo marchand -->
+        </a>
+        <div>Neuf</div>
+        <div>En stock</div>
+        <div>4.6/5</div>
+        <div>Metz</div>
+        <div><strong>15.97€</strong></div>
+      </div> <!-- Fin ligne 4 -->
+
+      <!-- 5ème ligne -->
+      <div class="row"> <!-- Ligne 5 -->
+        <a href="https://www.fnac.com/a16307836/Nirvana-Nevermind-30th-Anniversary-Edition-Deluxe-CD-album?awc=12665_1765968038_e3332ff45065c6348660c668e9ce584d&eaf-creative=generiqueaff&eaf-creativetype=1x1&eaf-name=generiqueaff&eaf-publisher=AWIN&eseg-item=285065&eseg-name=AWINID&oref=00000000-0000-0000-0000-000000000000&Origin=Awin285065&sv_campaign_id=285065&sv1=affiliate">
+          <div><img src="images/fnac.png" alt="boutique 5"></div> <!-- Logo marchand -->
+        </a>
+        <div>Neuf</div>
+        <div>En stock</div>
+        <div>4.6/5</div>
+        <div>Metz</div>
+        <div><strong>17.00€</strong></div>
+      </div> <!-- Fin ligne 5 -->
+
+      <!-- 6ème ligne -->
+      <div class="row"> <!-- Ligne 6 -->
+        <a href="https://www.fnac.com/a16307836/Nirvana-Nevermind-30th-Anniversary-Edition-Deluxe-CD-album?awc=12665_1765967984_15a3dc728fa0f2e0beb0b42a22c0c9cf&eaf-creative=generiqueaff&eaf-creativetype=1x1&eaf-name=generiqueaff&eaf-publisher=AWIN&eseg-item=285065&eseg-name=AWINID&oref=70f282d2-b0c1-ac02-e00c-e3e051c13000&Origin=Awin285065&sv_campaign_id=285065&sv1=affiliate">
+          <div><img src="images/fnac.png" alt="boutique 6"></div> <!-- Logo marchand -->
+        </a>
+        <div>Neuf</div>
+        <div>En stock</div>
+        <div>5/5</div>
+        <div>Metz</div>
+        <div><strong>23.00€</strong></div>
+      </div> <!-- Fin ligne 6 -->
+
+    </div> <!-- Fin merchant-table -->
+
+    <!-- ----- CARROUSEL 1 : Albums similaires ----- -->
+    <section class="carousel-section"> <!-- Section carrousel -->
+      <h2>Albums similaires</h2> <!-- Titre -->
+      <div class="carousel-container"> <!-- Conteneur carrousel -->
+        <button class="arrow left" data-target="carousel1">‹</button> <!-- Flèche gauche -->
+
+        <div class="carousel" id="carousel1"> <!-- Carrousel images -->
+          <img src="images/nirvana1.jpg" alt="Album 1">
+          <img src="images/nirvana2.jpg" alt="Album 2">
+          <img src="images/nirvana3.jpg" alt="Album 3">
+          <img src="images/nirvana4.jpg" alt="Album 4">
+          <img src="images/nirvana5.jpg" alt="Album 5">
+          <img src="images/nirvana6.jpg" alt="Album 6">
+          <img src="images/nirvana7.jpg" alt="Album 7">
+        </div> <!-- Fin carousel -->
+
+        <button class="arrow right" data-target="carousel1">›</button> <!-- Flèche droite -->
+      </div> <!-- Fin carousel-container -->
+    </section> <!-- Fin carousel-section -->
+
+    <!-- ----- CARROUSEL 2 : Récemment vus ----- -->
+    <section class="carousel-section"> <!-- Section carrousel 2 -->
+      <h2>Récemment vus</h2>
+      <div class="carousel-container"> <!-- Conteneur carrousel -->
+        <button class="arrow left" data-target="carousel2">‹</button>
+        <div class="carousel" id="carousel2"> <!-- Carrousel images -->
+  <a href="CD.html">
+  <img src="images/nirvana.jpg" alt="Album 5">
+  </a>
+          <img src="images/enhypen.jpg" alt="Album 2">
+          <img src="images/theodora.jpg" alt="Album 3">
+          <img src="images/posthuman.jpg" alt="Album 4">
+          <a href="vinyle.html">
+      <img src="images/arianagrande.jpg" alt="Album 1">
+  </a>
+          <img src="images/charliexcx.jpg" alt="Album 6">
+          <img src="images/maitregrims.jpg" alt="Album 7">
+        </div> <!-- Fin carousel -->
+        <button class="arrow right" data-target="carousel2">›</button>
+      </div> <!-- Fin carousel-container -->
+    </section> <!-- Fin carousel-section -->
+
+  </main> <!-- Fin album-section -->
+
+  <!-- ----- POPUP (post-it) ----- -->
+  <div id="popup" class="popup">Action effectuée !</div> <!-- Popup -->
+
+  <!-- ----- PIED DE PAGE ----- -->
+  <footer class="site-footer"> <!-- Footer -->
+    <div class="footer-container"> <!-- Conteneur footer -->
+
+      <!-- Logo et description -->
+      <div class="footer-left"> <!-- Bloc gauche -->
+        <img src="images/logo.png" class="footer-logo" alt="Logo bas de page"> <!-- Logo bas -->
+        <p>Disposer de toutes les informations à portée de main est essentiel <br>
+          pour prendre la meilleure décision. <br> </p> <!-- Texte -->
+        <p> Nous sommes l’un des meilleurs services de comparaison de prix<br>
+          et d'album au monde, ayant pour seul objectif d’aider les consommateurs <br>à prendre des décisions d’achat plus éclairées.</p> <!-- Texte -->
+      </div> <!-- Fin footer-left -->
+
+      <div class="footer-links"> <!-- Liens -->
+          <div class="col">
+              <h4>Explorer</h4>
+              <a href="accueil.html">Accueil</a>
+              <a href="">CD</a>
+              <a href="">Vinyles</a>
+          </div>
+
+          <div class="col">
+              <h4>Informations</h4>
+              <a href="">Favoris</a>
+              <a href="équipe.html">À propos</a>
+              <a href="contact.html">Contact</a>
+          </div>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-socials"> <!-- Bloc réseaux -->
+        <h4>Suivez-nous</h4>
+        <a href="https://www.facebook.com/?locale=fr_FR">
+          <img src="images/facebook.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com/">
+          <img src="images/instagram.png" alt="Instagram"></a>
+        <a href="https://www.youtube.com/?gl=FR&hl=fr">
+          <img src="images/youtube.png" alt="YouTube"></a>
+        <a href="https://www.tiktok.com/fr/">
+          <img src="images/tiktok.png" alt="TikTok"></a>
+      </div> <!-- Fin footer-socials -->
+
+    </div> <!-- Fin footer-container -->
+
+    <div class="footer-bottom"> <em> © 2025 Discope </em></div> <!-- Texte bas de page -->
+  </footer> <!-- Fin site-footer -->
+
+  <!-- ----- SCRIPT JS ----- -->
+  <script src="script.js"></script> <!-- Lien JS -->
+
+</body> <!-- Fin body -->
+</html> <!-- Fin HTML -->

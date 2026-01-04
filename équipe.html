@@ -1,0 +1,140 @@
+<!DOCTYPE html> <!-- déclaration HTML5 -->
+<html> <!-- ouverture html -->
+	<head> <!-- tête du document -->
+		<meta charset="utf-8" /> <!-- encodage caractères -->
+		<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+		<title>Notre équipe</title> <!-- titre onglet -->
+  		<!-- Bootstrap 5 CSS --> <!-- framework CSS -->
+   		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- lien bootstrap -->
+    	<!-- Bootstrap Icons --> <!-- icônes bootstrap -->
+    	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css"> <!-- lien icônes -->
+      <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"> <!-- police Manrope -->
+  <!-- Bootstrap 5 CSS --> <!-- framework -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- lien -->
+
+  <!-- fichier CSS --> <!-- style personnalisé -->
+  <link rel="stylesheet" href="style2.css"> <!-- lien CSS -->
+</head> <!-- fin head -->
+
+<body> <!-- body principal -->
+
+<!-- ----- HEADER ----- --> <!-- section header -->
+  <header> <!-- header -->
+    <div class="logo"> <!-- logo -->
+      <img src="images/logo.png" alt="Logo"> <!-- image logo -->
+    </div> <!-- fin logo -->
+
+    <!-- ---- BARRE DE RECHERCHE AVEC MICRO ---- --> <!-- recherche -->
+    <div class="search-bar"> <!-- barre recherche -->
+      <span class="search-icon"><img src="images/loupe.svg" class="loupe"></span> <!-- icône loupe -->
+      <input type="text" id="search-input" placeholder="Rechercher un album..."> <!-- champ texte -->
+      <button id="voice-btn" class="voice-btn">🔉</button> <!-- bouton micro -->
+    </div> <!-- fin search-bar -->
+
+		<nav class="main-nav"> <!-- Menu de navigation -->
+        <a class="nav-link" href="accueil.html">Accueil</a> <!-- Lien accueil -->
+        <a class="nav-link" href="">CD</a> <!-- Lien CD -->
+        <a class="nav-link" href="">Vinyle</a> <!-- Lien actif -->
+        <a class="nav-link" href="contact.html">Contact</a> <!-- Lien contact -->
+        <a class="nav-link active"href="équipe.html">À propos</a> <!-- Lien à propos -->
+        <a class="nav-link fav-menu">♥</a> <!-- Accès favoris -->
+        <button class="nav-cta" onclick="window.location.href='inscription.html'">S'inscrire</button>
+    </nav>
+
+  <!-- ----- POPUP (post-it) ----- --> <!-- popup -->
+  <div id="popup" class="popup">Action effectuée !</div> <!-- message -->
+  </header> <!-- fin header -->
+
+<!-- ----- onglets du header ----- --> <!-- section équipe -->
+	  <section class="equipe"> <!-- section -->
+    <div class="container"> <!-- container bootstrap -->
+      <h2>Notre équipe</h2> <!-- titre -->
+      <div class="row"> <!-- ligne -->
+
+<!-- ----- présentation de Léa la directrice ----- --> <!-- carte Léa -->
+        <div class="card"> <!-- carte -->
+          <div class="card-body"> <!-- contenu -->
+            <img src="images/Léa.jpg" alt="Léa"> <!-- image -->
+            <h5>Léa</h5> <!-- nom -->
+            <p class="subtitle">Directrice</p> <!-- poste -->
+            <p class="quote">En train de réécouter le dernier album de Billie Eilish pour la 50e fois.</p> <!-- citation -->
+          </div> <!-- fin card-body -->
+        </div> <!-- fin card -->
+
+<!-- ----- présentation d'Enora la directrice marketing ----- --> <!-- carte Enora -->
+        <div class="card"> <!-- carte -->
+          <div class="card-body"> <!-- contenu -->
+            <img src="images/Enora.jpg" alt="Enora"> <!-- image -->
+            <h5>Enora</h5> <!-- nom -->
+            <p class="subtitle">Directrice marketing</p> <!-- poste -->
+            <p class="quote">Grande fan de rock et métal</p> <!-- citation -->
+          </div> <!-- fin card-body -->
+        </div> <!-- fin card -->
+
+<!-- ----- présentation de Mike le web designer ----- --> <!-- carte Mike -->
+        <div class="card"> <!-- carte -->
+          <div class="card-body"> <!-- contenu -->
+            <img src="images/Mike.jpg" alt="Mike"> <!-- image -->
+            <h5>Mike</h5> <!-- nom -->
+            <p class="subtitle">Web designer</p> <!-- poste -->
+            <p class="quote">Ne lui demandez pas de choisir entre la pop et la k-pop.</p> <!-- citation -->
+          </div> <!-- fin card-body -->
+        </div> <!-- fin card -->
+  </section> <!-- fin section -->
+
+    <!-- ----- PIED DE PAGE ----- --> <!-- footer -->
+  <footer class="site-footer"> <!-- footer -->
+    <div class="footer-container"> <!-- container -->
+
+      <!-- Logo et description --> <!-- colonne gauche -->
+      <div class="footer-left"> <!-- footer gauche -->
+        <img src="images/logo.png" class="footer-logo" alt="Logo bas de page"> <!-- logo -->
+        <p>Disposer de toutes les informations à portée de main est essentiel <br>
+          pour prendre la meilleure décision. <br> </p> <!-- texte -->
+
+          <p> Nous sommes l’un des meilleurs services de comparaison de prix<br>
+          et d'album au monde, ayant pour seul objectif d’aider les consommateurs <br>à prendre des décisions d’achat plus éclairées.</p> <!-- texte -->
+      </div> <!-- fin footer-left -->
+
+      <!-- Liens du footer --> <!-- liens -->
+      <div class="footer-links"> <!-- conteneur liens -->
+
+				<div class="footer-links"> <!-- Liens -->
+						<div class="col">
+								<h4>Explorer</h4>
+								<a href="accueil.html">Accueil</a>
+								<a href="">CD</a>
+								<a href="">Vinyles</a>
+						</div>
+
+						<div class="col">
+								<h4>Informations</h4>
+								<a href="">Favoris</a>
+								<a href="équipe.html">À propos</a>
+								<a href="contact.html">Contact</a>
+						</div>
+				</div>
+
+      <!-- Réseaux sociaux --> <!-- réseaux -->
+      <div class="footer-socials"> <!-- socials -->
+        <h4><strong>Suivez-nous</strong></h4> <!-- titre -->
+        <a href= "https://www.facebook.com/?locale=fr_FR"> <!-- lien -->
+        <img src="images/facebook.png" alt="Facebook" ></a> <!-- image -->
+        <a href= "https://www.instagram.com/"> <!-- lien -->
+        <img src="images/instagram.png" alt="Instagram"></a> <!-- image -->
+        <a href= "https://www.youtube.com/?gl=FR&hl=fr"> <!-- lien -->
+        <img src="images/youtube.png" alt="YouTube"></a> <!-- image -->
+        <a href= "https://www.tiktok.com/fr/"> <!-- lien -->
+        <img src="images/tiktok.png" alt="TikTok"></a> <!-- image -->
+      </div> <!-- fin socials -->
+
+    </div> <!-- fin container -->
+
+    <div class="footer-bottom"> <em> © 2025 Discope </em></div> <!-- copyright -->
+  </footer> <!-- fin footer -->
+
+<!-- ----- SCRIPT JS ----- --> <!-- script -->
+  <script src="script.js"></script> <!-- lien JS -->
+
+</body> <!-- fin body -->
+</html> <!-- fin html -->
